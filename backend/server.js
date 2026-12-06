@@ -27,14 +27,14 @@ const server = http.createServer(app);
 // Socket.IO Configuration
 const io = new Server(server, {
   cors: {
-    origin: process.env.CLIENT_URL || 'http://localhost:5173',
+    origin: process.env.CLIENT_URL || 'https://telemedicine-management-system-3.onrender.com',
     methods: ['GET', 'POST'],
   },
 });
 
 // Middleware
 app.use(cors({
-  origin: process.env.CLIENT_URL || 'http://localhost:5173'
+  origin: process.env.CLIENT_URL || 'https://telemedicine-management-system-3.onrender.com'
 }));
 
 app.use(express.json());
