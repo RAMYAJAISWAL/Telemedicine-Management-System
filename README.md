@@ -78,3 +78,6 @@ npm run dev    # Starts Vite React app on http://localhost:5173
 | **Doctor (Cardiology)** | `dr.sharma@mediconnect.in` | `Password@123` |
 | **Doctor (Dermatology)** | `dr.iyer@mediconnect.in` | `Password@123` |
 | **Patient** | `rahul@example.com` | `Password@123` |
+
+
+LIVE DEMO LINK : https://telemedicine-management-system-3.onrender.com/
